@@ -1,0 +1,8 @@
+resource_group_name             = "test"
+azurerm_subnet                  = "test-subnet"
+azurerm_virtual_network         = "test-vnet"
+azurerm_network_interface       = "test-nic"
+azurerm_public_ip               = "test-public-ip"
+azurerm_windows_virtual_machine = "test-vm"
+location                        = "centralindia"
+azurerm_network_security_group  = "test-nsg"

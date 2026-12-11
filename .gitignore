@@ -1,0 +1,17 @@
+# Terraform files
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# Variable files
+
+
+# Crash logs
+crash.log
+
+# Sensitive files
+*.pem
+*.key
+
+# VS Code
+.vscode/
